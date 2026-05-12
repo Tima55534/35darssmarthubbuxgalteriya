@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Import va Valyuta - 35 Dars</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #D2FF28;
+            --dark-bg: #111311;
+            --card-bg: #1B1E1C;
+            --text-white: #ffffff;
+            --text-muted: rgba(255, 255, 255, 0.7);
+        }
+
+        body {
+            background-color: var(--dark-bg) !important;
+            color: var(--text-white);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+            background-image: radial-gradient(circle at 10% 20%, rgba(210, 255, 40, 0.12) 0%, transparent 60%) !important;
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .slides-container {
+            width: 100vw;
+            height: 100vh;
+            max-width: 100%;
+            max-height: 100%;
+            aspect-ratio: auto;
+            border: none !important;
+            box-shadow: none !important;
+            margin: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        h2 {
+            font-size: 2.6rem !important;
+            color: var(--primary-green) !important;
+            display: inline-block;
+            border-bottom: 2px solid var(--primary-green) !important;
+            padding-bottom: 8px;
+            margin: 0;
+            font-weight: 800;
+        }
+
+        .highlight {
+            color: var(--primary-green);
+            font-weight: 700;
+        }
+
+        .glass-box {
+            background: var(--card-bg) !important;
+            border: 1px solid rgba(210, 255, 40, 0.12) !important;
+            border-radius: 16px !important;
+            padding: 35px 45px !important;
+            width: 100%;
+            max-width: 1050px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4) !important;
+        }
+
+        .calc-step {
+            background: #232623 !important;
+            border-left: 3px solid var(--primary-green) !important;
+            padding: 18px 22px !important;
+            margin-bottom: 16px;
+            border-radius: 8px !important;
+            font-size: 1.2rem !important;
+            line-height: 1.5;
+            text-align: left;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .calc-step-title {
+            font-size: 1.25rem;
+            color: var(--primary-green);
+            font-weight: 700;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .section-header {
+            font-size: 2.8rem !important;
+            font-weight: 800;
+            text-align: center;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        .topic-subheader {
+            font-size: 2.3rem !important;
+            font-weight: 700;
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .controls {
+            position: absolute !important;
+            bottom: 30px !important;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 10;
+        }
+
+        .control-btn {
+            background: #0f1310 !important;
+            border: 1.5px solid rgba(210, 255, 40, 0.4) !important;
+            color: var(--primary-green) !important;
+            width: 45px !important;
+            height: 45px !important;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .slide {
+            padding: 40px !important;
+            display: none;
+        }
+
+        .slide.active {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="slides-container">
+        <!-- Slide 1: Intro -->
+        <div class="slide active" id="slide-1">
+            <div class="section-header">5-BO'LIM: IMPORT VA VALYUTA</div>
+            <div class="section-header" style="font-size: 1.8rem !important; opacity: 0.8; margin-top: -10px;">35-dars
+            </div>
+            <h1 class="topic-subheader" style="line-height: 1.4; margin-top: 30px; font-size: 3.5rem !important;">
+                Valyuta ayirboshlash<br>
+                Import va qo'shimcha xarajatlar<br>
+                GTD xujjati bilan tanishuv
+            </h1>
+            <div style="text-align: center; margin-top: 40px;">
+                <p style="font-size: 1.6rem; color: var(--primary-green); margin: 15px 0;">✓ Valyuta konvertatsiyasi</p>
+                <p style="font-size: 1.6rem; color: var(--primary-green); margin: 15px 0;">✓ Import tushunchasi va
+                    asosiy hujjatlar</p>
+                <p style="font-size: 1.6rem; color: var(--primary-green); margin: 15px 0;">✓ GTD tuzilishi va ahamiyati
+                </p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Konvertatsiya -->
+        <div class="slide" id="slide-2">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>Valyuta konvertatsiyasi</h2>
+            </div>
+            <div class="glass-box" style="max-width: 900px;">
+                <p style="font-size: 1.25rem; margin-bottom: 25px; line-height: 1.6;"><strong>Konvertatsiya (valyuta
+                        konvertatsiyasi)</strong> — bu bir mamlakat pul birligini (valyutasini) boshqa mamlakat pul
+                    birligiga ma'lum bir kurs bo'yicha ayirboshlash jarayonidir.</p>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">Soddaroq aytganda:</span>
+                    Bu sizning hisobingizdagi yoki hamyoningizdagi so'mni dollarga, yevroga yoki boshqa chet el
+                    valyutasiga almashtirishingizdir.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Import -->
+        <div class="slide" id="slide-3">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>Import nima?</h2>
+            </div>
+            <div class="glass-box">
+                <p style="font-size: 1.25rem; margin-bottom: 25px; line-height: 1.6;"><strong>Import</strong> — bu
+                    xorijiy mamlakatda ishlab chiqarilgan tovarlar, xizmatlar yoki intellektual mulk ob’ektlarini
+                    mamlakat hududiga olib kirish jarayonidir.</p>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">Soddaroq tushuntirganda:</span>
+                    Agar siz O'zbekistondagi tadbirkor sifatida Germaniyadan uskunalar yoki Xitoydan xomashyo sotib
+                    olsangiz, bu jarayon import deb ataladi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Asosiy Hujjatlar -->
+        <div class="slide" id="slide-4">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>Tashqi iqtisodiy faoliyatdagi asosiy hujjatlar</h2>
+            </div>
+            <div class="glass-box">
+                <div class="calc-step">
+                    <span class="calc-step-title">1. Kontrakt (Shartnoma):</span>
+                    Bu ikki yoki undan ortiq tomonlarning o‘zaro huquq va majburiyatlarini belgilovchi, o‘zgartiruvchi
+                    yoki bekor qiluvchi qonuniy kuchga ega bo‘lgan kelishuvdir.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">2. Invoys (Invoice):</span>
+                    Bu sotuvchi tomonidan xaridorga taqdim etiladigan, unda sotilgan tovarlar ro‘yxati, ularning miqdori
+                    va kelishilgan narxi ko‘rsatilgan asosiy tijorat hujjatidir.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">3. GTD (Bojxona yuk deklaratsiyasi):</span>
+                    Bu import yoki eksport qilinayotgan tovarlar haqidagi barcha ma'lumotlar jamlangan eng asosiy
+                    bojxona hujjatidir. Uni xalqaro tilda Customs Declaration deb ham atashadi. Siz uchun bu shunchaki
+                    qog'oz emas, balki tovarning tannarxini hisoblash va uni qonuniy ravishda sotuvga chiqarish uchun
+                    ruxsatnomadir.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: GTD nima uchun kerak -->
+        <div class="slide" id="slide-5">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>GTD nima uchun kerak?</h2>
+            </div>
+            <div class="glass-box">
+                <div class="calc-step">
+                    <span class="calc-step-title">Bojxona nazorati:</span>
+                    Davlat chegaradan nima kirib kelayotganini (miqdori, turi, vazni) shu hujjat orqali biladi.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">Soliq va bojlar:</span>
+                    Bojxona boji, aksiz va QQS (NDS) aynan GTD asosida hisoblanadi va to'lanadi.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">Statistika:</span>
+                    Davlatning tashqi savdo aylanmasini hisobga olish uchun xizmat qiladi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: GTD tuzilishi -->
+        <div class="slide" id="slide-6">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>GTDning tuzilishi (Buxgalter uchun muhim kataklar)</h2>
+            </div>
+            <div class="glass-box">
+                <p style="font-size: 1.25rem; margin-bottom: 25px;">GTD 54 ta katakdan (grafadan) iborat, lekin
+                    amaliyotda quyidagilar eng muhimi:</p>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">1-katak (Deklaratsiya turi):</span>
+                    Masalan, IM 40 — bu tovar "erkin muomala uchun", ya'ni sotish uchun olib kirilganini bildiradi.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">22-katak (Valyuta va umumiy summa):</span>
+                    Invoys bo'yicha tovarning narxi va qaysi valyutada ekanligi.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">42-katak (Tovar narxi):</span>
+                    Har bir alohida turdagi tovarning narxi.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">45-katak (Bojxona qiymati):</span>
+                    Soliqlar hisoblanadigan asosiy summa (tovar narxi + yetkazib berish xarajatlari).
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">47-katak (Hisoblangan to'lovlar):</span>
+                    Bu yerda siz to'lashingiz kerak bo'lgan bojxona yig'imi, boji va QQS summalari ko'rsatiladi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Natijalar -->
+        <div class="slide" id="slide-7">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>35-darsdan olingan natijalar</h2>
+            </div>
+            <div class="glass-box">
+                <div class="calc-step">
+                    <span class="calc-step-title">1. Valyuta va Import mohiyati:</span>
+                    Pul birliklarini ayirboshlash (konvertatsiya) hamda chet eldan tovar yoki xizmatlarni qonuniy asosda
+                    olib kirish (import) bo'limiga kirish qildik.
+                </div>
+                <div class="calc-step">
+                    <span class="calc-step-title">2. Asosiy hujjatlar:</span>
+                    Shartnoma (kontrakt), tijorat hujjati (invoys) va asosiy bojxona hujjati (GTD) larning farqlari va
+                    maqsadi o'rganib chiqildi.
+                </div>
+                <div class="calc-step">
+                    <span class="calc-step-title">3. Buxgalteriya uchun ahamiyati:</span>
+                    Tannarx va soliqlar hisobini yuritishda GTD dagi muhim kataklar (45, 47 va boshqalar) haqida aniq
+                    ma'lumotlarga ega bo'ldik.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Yakun -->
+        <div class="slide" id="slide-8">
+            <h1
+                style="text-align: center; line-height: 1.3; font-size: 3.5rem; letter-spacing: -1px; margin-top: 100px;">
+                O'SISHDAN<br>
+                <span style="color: var(--primary-green);">TO'XTAMANG!</span>
+                🚀
+            </h1>
+            <p
+                style="font-size: 1.3rem; color: var(--primary-green); margin-top: 25px; opacity: 0.6; text-align: center;">
+                AMALIYOTDA SINAB KO'RING</p>
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="controls">
+        <div class="control-btn" onclick="prevSlide()">❮</div>
+        <div class="control-btn" onclick="nextSlide()">❯</div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+            updateProgressBar();
+        }
+
+        function nextSlide() {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        }
+
+        function updateProgressBar() {
+            const progressBar = document.getElementById('progressBar');
+            if (progressBar) {
+                const progress = ((currentSlide + 1) / slides.length) * 100;
+                progressBar.style.width = progress + '%';
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'Space') nextSlide();
+            if (e.key === 'ArrowLeft') prevSlide();
+        });
+    </script>
+</body>
+
+</html>
